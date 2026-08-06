@@ -1,0 +1,11 @@
+{
+  "reporter": "mochawesome",
+  "reporter-option": [
+    "reportDir=reportes",
+    "reportFilename=ReporteEjecucion",
+    "reportTitle=Pruebas Automatizadas Belheza Billing",
+    "inline=true"
+  ],
+  "timeout": 15000,
+  "spec": "test/**/*.test.js"
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Belheza Billing - Iniciar sesión</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1>Iniciar sesión - Belheza Billing</h1>
+
+  <% if (error) { %>
+    <div id="loginError" style="color:red"><%= error %></div>
+  <% } %>
+
+  <form action="/login" method="POST">
+    <label for="usuario">Usuario</label>
+    <input id="usuario" name="usuario" type="text">
+
+    <label for="password">Contraseña</label>
+    <input id="password" name="password" type="password">
+
+    <button id="btnLogin" type="submit">Entrar</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Nuevo producto</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1>Nuevo producto</h1>
+
+  <% if (error) { %>
+    <div id="errorProducto" style="color:red"><%= error %></div>
+  <% } %>
+
+  <form action="/productos/crear" method="POST">
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" type="text">
+
+    <label for="precio">Precio</label>
+    <input id="precio" name="precio" type="text">
+
+    <label for="stock">Stock</label>
+    <input id="stock" name="stock" type="text">
+
+    <button id="btnGuardarProducto" type="submit">Guardar</button>
+  </form>
+</body>
+</html>

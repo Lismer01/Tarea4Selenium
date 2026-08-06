@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f1f5;
+  color: #2d2233;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: #6b2d5c;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav button {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: white;
+  color: #6b2d5c;
+}
+
+main, body > h1, body > form, body > p, body > table, body > a {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  max-width: 700px;
+  margin: 30px auto 10px auto;
+  padding: 0 20px;
+  color: #6b2d5c;
+}
+
+form {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 12px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 4px 0;
+  border: 1px solid #d8cfda;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6b2d5c;
+}
+
+button {
+  background: #6b2d5c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #52223f;
+}
+
+table {
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+th {
+  background: #6b2d5c;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f7fa;
+}
+
+td a {
+  margin-right: 10px;
+  color: #6b2d5c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+#btnNuevoProducto {
+  display: inline-block;
+  background: #6b2d5c;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+#mensajeExito {
+  background: #e3f6e8;
+  color: #227a3f;
+  padding: 12px 16px;
+  border-radius: 6px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+#loginError, #errorProducto {
+  background: #fdeaea;
+  color: #b3261e;
+  padding: 12px 16px;
+  border-radius: 6px;
+}

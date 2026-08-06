@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Eliminar producto</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1>Eliminar producto</h1>
+
+  <p>¿Confirma que desea eliminar el producto <strong><%= producto.nombre %></strong>?</p>
+
+  <form action="/productos/eliminar/<%= producto.id %>" method="POST">
+    <button id="btnConfirmarEliminar" type="submit">Confirmar eliminación</button>
+  </form>
+  <a id="btnCancelarEliminar" href="/productos">Cancelar</a>
+</body>
+</html>

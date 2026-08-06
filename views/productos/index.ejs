@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Belheza Billing - Productos</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <a id="navProductos" href="/productos">Productos</a>
+    <form action="/logout" method="POST" style="display:inline">
+      <button id="btnLogout" type="submit">Cerrar sesión</button>
+    </form>
+  </nav>
+
+  <h1>Inventario de productos</h1>
+
+  <% if (mensaje) { %>
+    <div id="mensajeExito" style="color:green"><%= mensaje %></div>
+  <% } %>
+
+  <a id="btnNuevoProducto" href="/productos/crear">Nuevo producto</a>
+
+  <% if (productos.length === 0) { %>
+    <p id="sinProductos">No hay productos de belleza registrados todavía.</p>
+  <% } else { %>
+    <table id="tablaProductos">
+      <thead>
+        <tr><th>Id</th><th>Nombre</th><th>Precio</th><th>Stock</th><th>Acciones</th></tr>
+      </thead>
+      <tbody>
+        <% productos.forEach(function(p) { %>
+          <tr class="producto-row" data-id="<%= p.id %>">
+            <td><%= p.id %></td>
+            <td><%= p.nombre %></td>
+            <td><%= p.precio %></td>
+            <td><%= p.stock %></td>
+            <td>
+              <a id="btnEditar-<%= p.id %>" href="/productos/editar/<%= p.id %>">Editar</a>
+              <a id="btnEliminar-<%= p.id %>" href="/productos/eliminar/<%= p.id %>">Eliminar</a>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  <% } %>
+</body>
+</html>

@@ -1,0 +1,7 @@
+1,blower,6000,4
+2,Shampoo Anticaspa,350,20
+3,Muestra Perfume,0.01,0
+4,Crema Facial,650,10
+5,Crema Corporal,500,10
+6,Locion Corporal,500,10000
+7,Producto Cancelar Eliminacion,200,5
